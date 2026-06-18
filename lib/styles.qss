@@ -1,0 +1,52 @@
+/* Real-texture dark brown brick with clean structural grout lines */
+QFrame {
+    background-image: url("lib/brick_texture.png");
+    background-repeat: repeat;
+    background-position: center;
+    
+    /* 3D inset drop-shadow borders simulating deep mortar alignment gaps */
+    border-top: 2px solid #5C4033;
+    border-left: 2px solid #5C4033;
+    border-right: 3px solid #2B1E17;
+    border-bottom: 3px solid #2B1E17;
+    border-radius: 2px;
+}
+/* --- Circular Control Buttons Layout --- */
+QPushButton {
+    border: none;
+    border-radius: 22px; /* Half of width/height to make a perfect circle */
+    font-size: 18px;
+}
+
+/* Forward / Start Button (Locked Dark Green) */
+QPushButton#send_btn {
+    color: white; 
+    background-color: #1B5E20; /* Deep Dark Green */
+    font-weight: bold;
+}
+QPushButton#send_btn:disabled {
+    background-color: #A5D6A7;
+    color: #E8F5E9;
+}
+
+/* Pause Button (Locked Dark Yellow / Gold) */
+QPushButton#stop_btn {
+    color: #000000; 
+    background-color: #FBC02D; /* Deep Dark Yellow */
+    border: 2px solid #F57F17;
+    font-weight: bold;
+}
+QPushButton#stop_btn:disabled {
+    background-color: #FFF59D;
+    border-color: #FFF176;
+    color: #9E9E9E;
+}
+
+/* Power / Quit Button (Red Gloss Style from Image) */
+QPushButton#quit_btn {
+    color: white; 
+    background-color: #D32F2F; /* Power Symbol Red */
+    border: 2px solid #B71C1C;
+    font-weight: bold;
+    font-size: 22px; /* Makes the power icon stand out clearly */
+}
